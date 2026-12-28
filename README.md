@@ -8,7 +8,7 @@
 - 카메라에서 초록 원이 가득 찼을 때 찍어 보세요. 설정에서 쉬운 모드와 자동 촬영을 선택할 수 있습니다.
 - 실제 길과 생물의 크기, 위치, 등장 시간은 게임에 맞게 조정했습니다. [작은 생물의 관찰 기록](MeadowRecords.txt)을 참고하세요.
 
-학교판 8.3.1 · 배경음악 LakeBreeze
+학교판 8.3.2 · 배경음악 LakeBreeze
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
