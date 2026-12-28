@@ -1,0 +1,51 @@
+풀잎 위 작은 이웃 · 참고한 생물 기록
+
+GBIF.org에서 게임 지도의 일산호수공원 범위와 대조한 대표 기록입니다.
+위치 오차나 동정 오류가 있을 수 있어요. 공원 안의 특정 지점이나 계절마다 볼 수 있다는 뜻은 아니에요.
+생물의 크기와 위치, 행동, 시간대는 수업과 게임을 위해 조정했습니다. 사진이나 소리는 가져오지 않았습니다.
+각 기록의 제공 기관과 이용 조건은 아래 GBIF 링크에서 확인할 수 있습니다.
+
+71. 오색나비 · Apatura ilia · 2023년 · 위치 불확실성 8m
+https://www.gbif.org/occurrence/4137868891
+
+72. 박각시 · Agrius convolvuli · 2022년 · 위치 불확실성 92m
+https://www.gbif.org/occurrence/3923380742
+
+73. 노란허리잠자리 · Pseudothemis zonata · 2024년 · 위치 불확실성 31m
+https://www.gbif.org/occurrence/4892135374
+
+74. 연분홍실잠자리 · Ceriagrion nipponicum · 2026년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/6947801504
+
+75. 소금쟁이 · Aquarius paludum · 2026년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/6480506628
+
+76. 알물방개 · Hyphydrus japonicus · 2024년 · 위치 불확실성 82m
+https://www.gbif.org/occurrence/4949879035
+
+77. 참매미 · Hyalessa maculaticollis · 2026년 · 위치 불확실성 6m
+https://www.gbif.org/occurrence/6451619094
+
+78. 넓적배사마귀 · Hierodula patellifera · 2021년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/5064903276
+
+79. 애홍점박이무당벌레 · Chilocorus kuwanae · 2018년 · 위치 불확실성 8m
+https://www.gbif.org/occurrence/1993705100
+
+80. 큰호리병벌 · Oreumenes decoratus · 2024년 · 위치 불확실성 8m
+https://www.gbif.org/occurrence/4901120555
+
+81. 무당거미 · Trichonephila clavata · 2022년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/5064946667
+
+82. 긴호랑거미 · Argiope bruennichi · 2022년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/5064948093
+
+83. 한국산개구리 · Rana coreana · 2020년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/5051666317
+
+84. 다람쥐 · Tamias sibiricus · 2021년 · 위치 오차 미기재
+https://www.gbif.org/occurrence/3722349750
+
+85. 꽃게거미 · Ebrechtella tricuspidata · 2018년 · 위치 불확실성 8m
+https://www.gbif.org/occurrence/1993705097
