@@ -195,6 +195,10 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
  const wasm = new URL("index.wasm",document.baseURI);
  window.fetch = async function(input,options) {
    const url = new URL(input instanceof Request ? input.url : input,document.baseURI);
+   if (url.href === new URL("ride.pck",wasm).href) {
+     url.searchParams.set("v","650c2641ab02");
+     return fetchFile(url,options);
+   }
    if (url.origin !== wasm.origin || url.pathname !== wasm.pathname) return fetchFile(input,options);
    if (!window.DecompressionStream) throw new Error("Safari나 Chrome을 최신 버전으로 업데이트해 주세요.");
    const packed=await fetchFile(new URL("engine.bin",wasm),options);
@@ -207,7 +211,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 0, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.wasm": 32012415, "ride.pck": 4956420}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4, "mainPack": "ride.pck"};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 0, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.wasm": 32012415, "ride.pck": 4977400}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4, "mainPack": "ride.pck"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
