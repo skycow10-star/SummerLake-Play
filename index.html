@@ -196,7 +196,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
  window.fetch = async function(input,options) {
    const url = new URL(input instanceof Request ? input.url : input,document.baseURI);
    if (url.href === new URL("index.pck",wasm).href) {
-     url.searchParams.set("v","e9d2485cdcab");
+     url.searchParams.set("v","78d889e4f0a8");
      return fetchFile(url,options);
    }
    if (url.origin !== wasm.origin || url.pathname !== wasm.pathname) return fetchFile(input,options);
@@ -211,7 +211,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":5078568,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":5082700,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
