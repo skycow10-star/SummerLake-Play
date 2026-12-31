@@ -4,6 +4,10 @@
 
 일산호수공원을 산책하며 85종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
 
+31.0 생물이 사는 곳
+
+생태도감에서 85종의 관찰 장소를 확인해 보세요. 오색딱따구리는 나무줄기에서, 꿀벌은 꽃밭에서, 왜가리는 얕은 물에서 만날 수 있어요. 관찰 장소는 게임 속 위치입니다.
+
 30.0 함께한 순간
 
 나의 탐험 → 새로 하기에서 이름이나 별명을 정해요. 이어 하기는 마지막으로 저장한 산책으로 돌아갑니다. 내 기록 · 꾸미기에서 다른 산책을 열 수 있어요. 같은 기기와 브라우저를 사용하세요.
@@ -44,7 +48,7 @@
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 30.0 · 배경음악 LakeBreeze
+학교판 31.0 · 배경음악 LakeBreeze
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
