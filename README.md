@@ -4,6 +4,16 @@
 
 일산호수공원을 산책하며 100종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
 
+75.0 맹이와 함께 찾는 가을
+
+가방 → 가을빛 → 낙엽 길을 걸어요. 맹이와 함께 둘러보다가 직접 발견한 곳을 눌러 보세요.
+
+- 낙엽 길에서 걸음이 멈추면 도토리를 눌러요. 청설모가 도토리를 들고 가는 걸 본 뒤 화면 위의 다음 목표를 눌러요.
+- 잠자리를 직접 맞히기 어려우면 주변 물가나 위의 ‘가까이 보기’를 눌러요. 카메라가 열리면 평소처럼 사진을 찍어요. 칡부엉이도 같은 방법으로 찾아요.
+- 호수교에 새 그림자가 지나가면 하늘이나 ‘하늘 올려다보기’를 눌러요. 얼마든지 구경하다가 ‘손 흔들기’를 눌러 배웅해요. ‘사진 찍기’는 선택이며 별도 사진 파일로 내려받아요.
+- 컴퓨터에서는 위의 목표를 Enter로 선택할 수 있어요. 하늘을 보는 중에는 C로 사진을 찍고 Enter로 손을 흔들어요.
+- 일반 모드에서 도감의 ‘찾아가기’를 누르면 길에 단서가 나타나요. 맹이 도움으로 바로 가도 돼요. 같은 동물을 여러 번 놓치면 다시 나타난 뒤 촬영할 시간이 길어져요.
+
 70.0 호수 산책 · 가을빛
 
 가방 → 가을빛 → 낙엽 길을 걸어요 순서로 눌러요. 한 장이 끝나면 화면 위의 ‘가을빛’을 눌러 다음 장으로 가요.
@@ -125,7 +135,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 70.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 75.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
