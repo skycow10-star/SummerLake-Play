@@ -2,7 +2,18 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
-일산호수공원을 산책하며 85종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
+일산호수공원을 산책하며 100종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
+
+70.0 호수 산책 · 가을빛
+
+가방 → 가을빛 → 낙엽 길을 걸어요 순서로 눌러요. 한 장이 끝나면 화면 위의 ‘가을빛’을 눌러 다음 장으로 가요.
+
+- 맹이와 낙엽 길을 걷고, 빨간 날개를 찍고, 쓰레기를 주워요. 호수교에서 새들을 배웅하고 칡부엉이를 찾아요. 마지막에는 노을 벤치에서 ‘찰칵!’을 직접 눌러요. 가방 → 가을빛에서 사진을 다시 보거나 저장할 수 있어요.
+- 가을빛에서 여름으로 돌아가도 이야기와 기념사진은 남아요. 이전 기록은 같은 기기와 브라우저에서 ‘이어 하기’로 열어요. 손님 기록은 종료하면 사라져요.
+- 생태도감은 100종이에요. 여름의 마지막 보상은 계속 85종에서 받아요. 새들의 이동과 만남, 생물의 위치와 시간은 이야기와 탐험을 위해 각색했어요.
+- 참새가 새끼에게 먹이를 주는 순간을 기다려 보세요. 특별한 행동이 보일 때 카메라 속 시간이 잠깐 느려져요. 맹이는 함께한 순간을 기억하고 가끔 작은 부탁도 해요.
+- 나의 공원에서 놓을 물건을 미리 볼 수 있어요. 돌과 꽃, 물가를 꾸미고 물을 주거나 사진을 찍어 보세요. 세 친구가 자라면 축제가 열려요.
+- 가을 산책 음악은 이 게임을 위해 만든 AutumnWalk입니다.
 
 65.0 나의 첫 번째 여름
 
@@ -114,7 +125,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 65.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival
+학교판 70.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
