@@ -4,6 +4,15 @@
 
 일산호수공원을 산책하며 100종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
 
+85.0 나만의 특별한 하루
+
+가방 → 함께 놀기 → 순간 카메라에서 다람쥐를 만나 보세요. 나무 위, 풀숲, 도토리 숨기기 중 하나를 누르거나 기다려 보세요.
+가방 → 함께 놀기 → 다시 보는 공원에서 여덟 곳 중 하나를 골라요. 가운데를 누르거나 잠깐 기다리면 숨은 장면을 볼 수 있어요.
+한 장 남기기 → 다음 → 아까와 비교로 날씨가 달라진 풍경을 나란히 봐요. 다른 장소로 가거나 여기서 걷기를 누르면 원래 날씨로 돌아와요.
+꽃밭 옆이나 물가에서 잠시 멈추고 맹이를 지켜보세요. 사진이나 발견이 쌓이면 가방 옆 그림일기에서 이번 산책의 최근 장면을 여덟 개까지 다시 볼 수 있어요.
+그림일기와 비교용 풍경은 이번 산책 동안만 남아요. 촬영한 생물 사진은 기존 사진첩에 보관돼요. 일기를 다 채우지 않아도 이야기를 끝까지 볼 수 있어요.
+공원 지형과 생물이 나타나는 장소와 시간은 관찰 놀이를 위해 각색했어요.
+
 80.0 맹이와 산책
 
 오른쪽 위 가방 → 함께 놀기를 열어 보세요.
@@ -146,7 +155,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 80.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 85.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
