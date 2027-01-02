@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="viewport-fit=contain,width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>호수 산책 - 계절빛</title>
+		<title>맹이와 나의 사계절</title>
 		<style>
 html, body, #canvas {
 	margin: 0;
@@ -127,7 +127,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
 <path stroke="#2b6359" d="M162 37q8 -2 13 5q4 -8 12 -9M226 21q7 -1 10 5q3 -6 9 -7"/>
 </g>
 <g transform="translate(278,91)"><ellipse rx="23" ry="11" fill="#fff6d9"/><ellipse cx="-5" rx="14" ry="7" fill="#b58961"/><circle cx="16" cy="-10" r="11" fill="#115447"/><circle cx="19" cy="-12" r="2" fill="white"/><ellipse cx="29" cy="-7" rx="7" ry="3" fill="#ffb437"/></g></svg>
-<h1>호수 산책</h1><div id="arrival-note" aria-live="polite">호수공원으로 가는 중이에요</div></div>
+<h1>맹이와 나의 사계절</h1><div id="arrival-note" aria-live="polite">산책을 준비하고 있어요</div></div>
 			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
@@ -196,7 +196,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
  window.fetch = async function(input,options) {
    const url = new URL(input instanceof Request ? input.url : input,document.baseURI);
    if (url.href === new URL("index.pck",wasm).href) {
-     url.searchParams.set("v","080698ec276b");
+     url.searchParams.set("v","a1c9c9485b45");
      return fetchFile(url,options);
    }
    if (url.origin !== wasm.origin || url.pathname !== wasm.pathname) return fetchFile(input,options);
@@ -211,7 +211,7 @@ body{background:#123932;user-select:none;-webkit-user-select:none;-webkit-touch-
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7834076,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7847724,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 

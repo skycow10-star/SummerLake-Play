@@ -1,8 +1,12 @@
-# 호수 산책 · 계절빛
+# 맹이와 나의 사계절
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
-일산호수공원을 산책하며 100종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
+150.0 · 사진첩의 빈자리와 비가 그친 뒤
+
+가로 화면에서 새로 하기 또는 이어 하기를 누르고 공원을 고르세요. 일산호수공원과 성사체육공원은 어느 쪽부터 시작해도 됩니다. 산책을 마치고 이어 하기를 누르면 같은 캐릭터로 다른 공원에 갈 수 있어요.
+
+둥근 카메라가 노랗게 빛나면 주변을 살펴보세요. 처음 만난 친구의 이름은 사진을 찍은 뒤에 나와요. 촬영 화면에서 풍경을 누르면 가까이에 생물이 있어도 경치를 찍어요. 공원별 최근 풍경 4장은 사계절 사진의 추억 보기에서 볼 수 있어요.
 
 145.0 도토리를 숨겼던 곳
 
@@ -244,7 +248,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 120.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 150.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
