@@ -2,6 +2,14 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
+175.0 · 맹이와 함께 직접 찾아보는 산책
+
+호수공원에서는 맹이나 오른쪽 위 힌트를 눌러 보세요. 화면 방향과 지도에 표시된 넓은 구역을 보고 직접 찾아갑니다. 가까워지면 표시가 사라져요. 준비를 마치면 맹이가 사진을 보여 달라고 말을 걸어요. 성사체육공원에서는 힌트를 누른 뒤 지도를 열어 보세요.
+
+왼쪽 아래를 누르고 밀면 이동 단추가 보입니다. 호수공원 물가에서 맹이와 빈 수면을 톡 누르면 물수제비를 할 수 있어요. 촬영 중에는 구도를 조절하며 특별한 동작을 기다려 보세요. 성사체육공원에서 꽃을 찾아온 친구도 여러 동작을 기록할 수 있어요. 도감에서 실제 사진 보기와 내 사진 보기로 번갈아 비교해 보세요. 웹에서는 처음 볼 때 해당 사진을 인터넷에서 불러옵니다.
+
+[실제 사진 출처와 조건](GuidePhotos/credits.html) · 알물방개와 밤바구미 사진은 비영리 조건입니다.
+
 170.0 · 살짝 건드리면 찾아오는 친구들
 
 성사체육공원에서 맑은 봄이나 여름에는 가까운 꽃을, 가을에는 낙엽을 눌러 보세요. 굴러가는 도토리와 비가 갠 뒤의 웅덩이도 살펴보세요. 카메라 버튼의 테두리가 줄어드는 동안 사진을 찍을 수 있어요. 보통은 7초, 쉬운 모드는 12초 동안 기다려 줍니다. 놓치면 다시 눌러도 돼요. 자동 촬영도 쓸 수 있어요.
@@ -266,7 +274,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 170.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 175.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
