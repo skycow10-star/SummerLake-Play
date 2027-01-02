@@ -2,6 +2,12 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
+160.0 · 숲길에서 만난 순간
+
+성사체육공원에서 산책하다가 새 무리나 나비가 보이면 노란 카메라를 눌러 보세요. 이 장면은 풍경으로 저장돼요. 가까이에 관찰할 친구가 있으면 카메라를 다시 눌러 도감 사진도 찍을 수 있어요. ‘비가 그친 뒤’ 이야기에는 도감에 담은 서로 다른 세 종류의 친구가 필요해요.
+
+일산호수공원에서는 노을, 물안개, 비 갠 뒤에 광장 앞 호수 쪽을 바라보세요. 날아가는 새를 놓쳐도 잠시 기다리면 다시 볼 수 있어요.
+
 155.0 · 비가 그친 뒤
 
 성사체육공원에서 서로 다른 숲 친구 세 종류를 찍어 보세요. ‘물가까지 걷기’를 누르거나 직접 작은 새 마당 옆 물가로 가세요. ‘물가 살펴보기’로 이야기를 열고 ‘답장 고르기’에서 귀를 기울이거나 사진을 찍을 수 있어요. 소리를 꺼도 자막과 물결로 맹이의 답장을 알 수 있어요.
@@ -252,7 +258,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 155.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 160.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
