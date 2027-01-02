@@ -4,6 +4,11 @@
 
 일산호수공원을 산책하며 100종의 생물을 사진으로 기록하는 학생용 웹게임입니다. 태블릿과 휴대폰은 가로로 돌려 주세요. 카메라에서 생물을 누른 뒤 오른쪽 노란 촬영 버튼으로 찍어요.
 
+105.1 최고 화질
+
+시작 화면의 설정 → 그래픽 → 최고 화질로 바꿔 보세요. 느리면 같은 줄의 학교 기본이나 최저 사양으로 돌아가요. 산책 중에는 가방 → 내 정보 → 산책 설정 → 소리와 화면에서 바꿀 수 있어요. 화면과 소리에는 모바일과 아름답게도 있어요.
+화질은 실행 중에만 유지돼요. 웹을 다시 열면 가벼운 화질로 시작해요.
+
 105.0 맹이와 함께한 하루
 
 일반 모드에서 가방 옆 ‘더 보기’를 누르면 장소와 날씨, 이야기, 그림일기 등 숨겨진 안내를 다시 볼 수 있어요. 동물을 발견하고 멈추면 노란 ‘보기’를 눌러요. 그냥 걸어가도 좋아요.
@@ -187,7 +192,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 105.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 105.1 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
