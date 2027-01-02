@@ -2,6 +2,12 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
+170.0 · 살짝 건드리면 찾아오는 친구들
+
+성사체육공원에서 맑은 봄이나 여름에는 가까운 꽃을, 가을에는 낙엽을 눌러 보세요. 굴러가는 도토리와 비가 갠 뒤의 웅덩이도 살펴보세요. 카메라 버튼의 테두리가 줄어드는 동안 사진을 찍을 수 있어요. 보통은 7초, 쉬운 모드는 12초 동안 기다려 줍니다. 놓치면 다시 눌러도 돼요. 자동 촬영도 쓸 수 있어요.
+
+일산호수공원에서 갈대 옆 물가를 바라보고 잠시 멈춰 보세요. 오리 가족이 나타날 수 있어요. 두 공원은 어느 쪽에서 시작해도 됩니다.
+
 165.0 · 한 장에 담은 친구들
 
 성사체육공원에서 카메라가 빛날 때 나비 무리를 찍어 보세요. 화면 안에 뚜렷하게 담긴 친구는 종류별로 도감에 남아요. 세 종류가 한 장에 담기면 작은 새 마당 옆 물가로 가서 맹이의 이야기를 이어갈 수 있어요.
@@ -260,7 +266,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 165.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 170.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
