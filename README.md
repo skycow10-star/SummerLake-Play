@@ -2,6 +2,14 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
+180.0 · 계절이 바뀌면 다시 만나요
+
+산책 중 맹이 곁에 이야기가 뜨면 눌러 보세요. 길이 궁금할 때는 오른쪽 위 힌트를 누르고 지도에서 주변을 찾아보세요. 조이스틱을 멀리 밀거나 Shift를 누르면 달립니다. 호수공원 가방의 설정에서 달리기 버튼을 켜거나 끌 수 있어요.
+
+가방의 사진첩에서 내 사진, 생태도감, 추억을 골라 보세요. 호수공원에서 이번 버전으로 사진을 찍고 계절을 바꾸면 지도에서 지난 계절 사진 자리를 찾을 수 있어요. 근처에서 다시 찍고 내 사진에서 다른 계절 보기를 눌러 보세요. 비교할 때는 원래 사진의 이름과 저장 버튼이 잠시 잠겨요. 실사 비교는 생태도감에 있습니다.
+
+물고기가 뛰기 전에 생기는 파문과 꽃을 찾은 나비가 날개를 펼치기 전의 움직임도 관찰해 보세요. 촬영 화면의 안내와 보상 문구를 줄이고, 호수의 반사와 숲의 그늘을 다듬었어요.
+
 176.0 · 호숫가를 따라 달리는 길
 
 한울광장 남쪽에서 물빛 자전거길을 따라 달려 보세요. 길이 꺾이는 부분을 둥글게 다듬고, 자전거길과 샛길이 겹칠 때에도 계속 탈 수 있게 했어요. 고양꽃전시관 북동쪽 샛길의 불필요한 왕복을 없애고, 자동 산책은 커브 앞에서 조금씩 시선을 돌립니다. 호수공원 지도와 미니맵은 걸을 때 보이는 길을 따라갑니다. 성사체육공원 지도에는 숲길과 내 위치를 더 정확하게 표시합니다.
@@ -278,7 +286,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 176.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 180.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
