@@ -2,7 +2,11 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
-150.0 · 사진첩의 빈자리와 비가 그친 뒤
+155.0 · 비가 그친 뒤
+
+성사체육공원에서 서로 다른 숲 친구 세 종류를 찍어 보세요. ‘물가까지 걷기’를 누르거나 직접 작은 새 마당 옆 물가로 가세요. ‘물가 살펴보기’로 이야기를 열고 ‘답장 고르기’에서 귀를 기울이거나 사진을 찍을 수 있어요. 소리를 꺼도 자막과 물결로 맹이의 답장을 알 수 있어요.
+
+이미 답장을 보냈다면 겨울을 제외한 계절에 ‘비 갠 뒤’ 날씨로 물가에 다시 가 보세요. ‘다시 만나기’에서 다른 답장도 남길 수 있어요.
 
 가로 화면에서 새로 하기 또는 이어 하기를 누르고 공원을 고르세요. 일산호수공원과 성사체육공원은 어느 쪽부터 시작해도 됩니다. 산책을 마치고 이어 하기를 누르면 같은 캐릭터로 다른 공원에 갈 수 있어요.
 
@@ -248,7 +252,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 150.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 155.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
