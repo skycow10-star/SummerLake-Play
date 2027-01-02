@@ -2,11 +2,13 @@
 
 [게임 시작하기](https://skycow10-star.github.io/SummerLake-Play/)
 
-160.0 · 숲길에서 만난 순간
+165.0 · 한 장에 담은 친구들
 
-성사체육공원에서 산책하다가 새 무리나 나비가 보이면 노란 카메라를 눌러 보세요. 이 장면은 풍경으로 저장돼요. 가까이에 관찰할 친구가 있으면 카메라를 다시 눌러 도감 사진도 찍을 수 있어요. ‘비가 그친 뒤’ 이야기에는 도감에 담은 서로 다른 세 종류의 친구가 필요해요.
+성사체육공원에서 카메라가 빛날 때 나비 무리를 찍어 보세요. 화면 안에 뚜렷하게 담긴 친구는 종류별로 도감에 남아요. 세 종류가 한 장에 담기면 작은 새 마당 옆 물가로 가서 맹이의 이야기를 이어갈 수 있어요.
 
-일산호수공원에서는 노을, 물안개, 비 갠 뒤에 광장 앞 호수 쪽을 바라보세요. 날아가는 새를 놓쳐도 잠시 기다리면 다시 볼 수 있어요.
+숲에서 다시 찍어도 대표 사진은 유지됩니다. 사진첩의 ‘특별한 순간’에서 원하는 성사 사진을 열고 ‘대표 사진으로’를 누르면 바꿀 수 있어요. 공원마다 특별한 순간은 최대 12장이고, 같은 조건에서는 별이 더 많은 사진이 남습니다. 첫 촬영을 한 숲 관찰 지점에서 다른 계절에도 사진을 찍어 사계절 사진의 추억 보기를 열어 보세요.
+
+호수공원에서는 함께 담긴 친구도 기록할 수 있어요. 보상은 중심이 된 친구 한 종류를 기준으로 줍니다.
 
 155.0 · 비가 그친 뒤
 
@@ -258,7 +260,7 @@ https://www.nie.re.kr/nie/pgm/edSpecies/view.do?menuNo=200121&speciesSn=91
 
 [탈것 체험하기](https://skycow10-star.github.io/SummerLake-Play/ride.html) · 사진을 찍지 않아도 자전거와 롤러스케이트를 탈 수 있어요. 체험 기록은 저장되지 않아요.
 
-학교판 160.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
+학교판 165.0 · 배경음악 LakeBreeze, Memory, SummerEnd, Festival, AutumnWalk
 
 지도 © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [지도 데이터 출처](https://github.com/skycow10-star/ilsan-eco/blob/main/data/smooth_wetland.json)
 
